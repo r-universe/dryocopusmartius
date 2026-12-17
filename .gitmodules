@@ -2,6 +2,12 @@
 	path = .registry
 	url = https://github.com/dryocopusmartius/dryocopusmartius.r-universe.dev
 	branch = HEAD
+[submodule "lasR"]
+	path = lasR
+	url = https://github.com/r-lidar/lasR
+[submodule "lidR"]
+	path = lidR
+	url = https://github.com/r-lidar/lidR
 [submodule "lidarflow"]
 	path = lidarflow
 	url = https://github.com/DryocopusMartius/lidarflow
